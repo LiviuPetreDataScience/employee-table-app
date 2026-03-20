@@ -1,10 +1,20 @@
-# Project overview
+# Project Overview
 
-This file contains project-specific business and technical context.
+## Goal
+Build a simple web application with a table of employees:
+- fields: name, age, position
+- user can add, edit, delete rows
+- sorting and filtering from column headers
+- inline add row at bottom
 
-Update this file for each new project:
-- goal
-- architecture
-- constraints
-- key decisions
-- client-specific notes
+## Architecture
+- Backend: Python (API + persistence)
+- Frontend: React
+- No authentication
+
+## Data persistence
+- Data must persist after app restart (not purely in-memory)
+
+## Notes
+- UI should be simple and clean
+- Edit/Delete via icons on each row
